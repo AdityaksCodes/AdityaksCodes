@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am currently in college and I’m looking for help with AI and Machine learning and learn it side by side. <br>I have got interest towards AI since I saw Manus AI browsing the websites like an actual person through Manus Computer.<br>Also my interest Game development is not any less than AI
+I am currently in college and I’m looking for help with AI and Machine learning and learn it side by side. <br>I have got interest towards AI since I saw Manus AI browsing the websites like an actual person through Manus Computer.<br>Also my interest in Game development is not any less than in AI
 
 
 ## 🌐 Socials:
